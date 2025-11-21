@@ -1,6 +1,6 @@
 # Hackintosh EFI -- IdeaPad 330-15IKBR
 
-![OpenCore](https://img.shields.io/badge/OpenCore-1.0.1-blue) ![macOS](https://img.shields.io/badge/macOS-Sequoia_15.7.1-orange) ![Status](https://img.shields.io/badge/Status-Working-brightgreen)
+![OpenCore](https://img.shields.io/badge/OpenCore-1.0.6-blue) ![macOS](https://img.shields.io/badge/macOS-Sequoia_15.7.2-orange) ![Status](https://img.shields.io/badge/Status-Working-brightgreen)
 
 ## ⚠️ Important
 
@@ -21,6 +21,13 @@
 | **Ethernet**  | Realtek RTL8111                                                               |
 | **Audio**     | Realtek ALC230 (layout-id=20)                                                 |
 | **Input**     | PS2 Keyboard & ELAN TrackPad                                                  |
+
+# 📷 Screenshots
+![About This Mac](Screenshots/AboutThisMac.png)
+![My Kexts](Screenshots/ExtensionsHackintool.png)
+![Sound page on Hackintool](Screenshots/AudioHackintool.png)
+![USB Page on Hackintool](Screenshots/USBHackintool.png)
+![PCIe Page on Hackintool](Screenshots/PCIeHackintool.png)
 
 # 🚦 Compatibility Overview
 
@@ -49,3 +56,4 @@
 -   **Ethernet:** Working perfectly (RTL8111 v2.4.2).
 -   **Wi-Fi:** **NOT WORKING** --- QCA9377 unsupported.
     -   Replacement incoming: **Intel AC3165**.
+
